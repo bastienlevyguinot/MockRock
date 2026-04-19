@@ -1,0 +1,16 @@
+{
+	"/": [
+		"src/routes/+page.ts"
+	],
+	"/competition": [
+		"src/routes/competition/+page.ts",
+		"src/routes/competition/+page.server.ts"
+	],
+	"/dashboard": [],
+	"/landing": [
+		"src/routes/landing/+page.ts"
+	],
+	"/terminal": [
+		"src/routes/terminal/+page.ts"
+	]
+}

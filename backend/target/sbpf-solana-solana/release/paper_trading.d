@@ -1,0 +1,1 @@
+/Users/BastienLevy-Guinot/Documents/GitHub/MockRock/backend/target/sbpf-solana-solana/release/paper_trading.so: /Users/BastienLevy-Guinot/Documents/GitHub/MockRock/backend/programs/contracts/src/lib.rs

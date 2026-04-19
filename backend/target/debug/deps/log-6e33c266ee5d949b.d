@@ -1,0 +1,10 @@
+/Users/BastienLevy-Guinot/Documents/GitHub/MockRock/backend/target/debug/deps/log-6e33c266ee5d949b.d: /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/lib.rs /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/macros.rs /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/serde.rs /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/__private_api.rs
+
+/Users/BastienLevy-Guinot/Documents/GitHub/MockRock/backend/target/debug/deps/liblog-6e33c266ee5d949b.rlib: /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/lib.rs /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/macros.rs /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/serde.rs /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/__private_api.rs
+
+/Users/BastienLevy-Guinot/Documents/GitHub/MockRock/backend/target/debug/deps/liblog-6e33c266ee5d949b.rmeta: /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/lib.rs /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/macros.rs /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/serde.rs /Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/__private_api.rs
+
+/Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/lib.rs:
+/Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/macros.rs:
+/Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/serde.rs:
+/Users/BastienLevy-Guinot/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/log-0.4.29/src/__private_api.rs:
